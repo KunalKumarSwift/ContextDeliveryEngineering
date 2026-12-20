@@ -1,0 +1,15 @@
+# Replace the placeholder handles with real teams or people.
+/AGENTS.md                      @org/eng-managers
+/org/                           @org/architects @org/eng-managers
+/platforms/ios/                 @org/ios-leads
+/platforms/android/             @org/android-leads
+/platforms/bff/                 @org/bff-leads
+/platforms/qa/                  @org/qa-leads
+/decisions/                     @org/architects
+/scripts/                       @org/architects
+/.github/                       @org/architects
+
+# Contracts need all three engineering sides.
+/features/**/contract.openapi.yaml  @org/bff-leads @org/ios-leads @org/android-leads
+# Acceptance criteria need QA.
+/features/**/acceptance.feature     @org/qa-leads
