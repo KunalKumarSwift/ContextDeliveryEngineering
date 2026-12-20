@@ -1,6 +1,6 @@
 # ContextDeliveryEngineering
 
-Shared context repo for iOS, Android, Node.js BFF and QA teams. See `docs/ADOPTION-PLAYBOOK.md` for how to drive it.
+Shared context repo for iOS, Android, Node.js BFF and QA teams. See `docs/ADOPTION-PLAYBOOK.md` for how to drive it and `docs/TRAINING-CHECKLIST.md` for training each team.
 
 
 Shared source of truth for the iOS, Android, Node.js BFF and QA teams.
